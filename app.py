@@ -50,7 +50,7 @@ with st.container(key="kopf"):
     st.title("🧭 Was ist ein Feld wert?")
 st.markdown(
     """
-Ein Roboter fährt durch drei Gänge und folgt dabei einer festen Regel: fast immer die beste Richtung. Ein kleines neuronales Netz soll für jedes
+Ein Roboter fährt durch drei Gänge und folgt dabei einer festen Regel: meist die beste Richtung. Ein kleines neuronales Netz soll für jedes
 Feld und jede Aktion schätzen, wie viel unter dieser Regel noch zu holen ist. Die zusätzlichen Aktionen („warten“) bringen nichts, und bei
 kleinem ε probiert die Regel außer der besten Aktion kaum etwas. **Dueling** teilt das Netz in zwei Ströme: **eine Zahl je Feld** (den Mittelwert über alle Aktionen) und **einen Vorteil je Aktion**. Weiter unten: die **Kernfrage**,
 **Ein Feld, alle Aktionen** und der Expander **📐 Mathematische Formulierung**.
@@ -153,7 +153,7 @@ st.markdown(
 |---|---|
 | **Nur Bewerten** | Die Regel steht fest. Ob Dueling beim Steuern hilft, zeigt diese Demo nicht. |
 | **Aktionen ohne Wirkung** | „Warten“ ändert nichts am Feld, und alle Warte-Aktionen sind gleich: ein für Dueling günstiger Fall. |
-| **Trainingslänge** | Bei 5 Aktionen und ε = 0,001 lag im Median zwischen 10.500 und 25.500 Schritten das DQN vorn, davor und danach Dueling. |
+| **Trainingslänge** | Bei 5 Aktionen und ε = 0,001 lag an den gespeicherten Kontrollpunkten (alle 2.500 Schritte) im Median von 10.500 bis 25.500 Schritten das DQN vorn, davor und danach Dueling. |
 | **Ohne die Atari-Zusätze der Originalarbeit** | Keine Gradientenkappung, kein Faktor 1/√2; für den Korridorversuch nennen Wang u. a. sie nicht. |
 | **Eine Welt** | Alle Aussagen gelten für diese Gänge, 100.000 Schritte und diese Einstellungen. |
 """

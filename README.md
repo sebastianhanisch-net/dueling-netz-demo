@@ -31,8 +31,8 @@ der Demo: **Sinkt dadurch der Fehler der geschätzten Werte, wenn eine feste Reg
   `python tools/dul_erzeugen.py`. Die App rechnet selbst nichts, ein Lauf dauert Minuten.
 - **Voreingestellter Lauf:** Zufalls-Seed 64, in der Voreinstellung der Lauf, der den Medianen beider Netze am nächsten liegt.
 - **Fehler am Ende:** mittlere quadratische Abweichung von den exakt berechneten Werten, Mittel der letzten 10 % der Kontrollpunkte.
-- **Maßstab:** die konstante Schätzung, der kleinste Fehler, den eine einzige Zahl für alle Felder und Aktionen erreicht. Wer darüber liegt, kennt die
-  Unterschiede nicht.
+- **Maßstab:** die konstante Schätzung, der kleinste Fehler, den eine einzige Zahl für alle Felder und Aktionen erreicht. Wer darüber liegt, ist im
+  Fehler nicht besser als eine einzige Zahl für alle Felder und Aktionen.
 
 ## Befunde (gemessen)
 
